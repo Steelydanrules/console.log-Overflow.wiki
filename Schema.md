@@ -2,7 +2,7 @@
 Name | Type | add'l info
 ------------ | ------------- | -------------
 id | integer 
-email | string | | null_false, add_index (unique)
+email | string | null_false, add_index (unique)
 display_name | string | null_false, add_index (unique)
 password_digest | string | null_false
 session_token | string | null_false, add_index (unique)
