@@ -20,6 +20,7 @@ Name | Type | add'l info
 answerer_id | int | answer_id (belongs to User), null_false, add_index
 question_id | int | answer_id (belongs to Question), null_false, add_index
 body| text
+parent_answer_id | int | allow null (bonus)
 
 # Likes - Polymorphic
 Name | Type | add'l info
