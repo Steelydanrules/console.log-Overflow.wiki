@@ -11,22 +11,16 @@
  * homepage
 
 */login
- * NEW session - log-in prompt
+ * NEW session - log-in prompt DONE
 
 */signup sign-up page
- * NEW user page - sign-up prompt
+ * NEW user page - sign-up prompt DONE
 
 */users/user_id
- * SHOW the page of a specific user
-
-*/users - all users
- * user INDEX page
+ * SHOW the page of a specific user 
 
 */questions - all questions
  * INDEX of questions
-
-*/answers - all answers
- * INDEX of answers
 
 */ questions/question_id - one particular question
  * SHOW page of 1 question
@@ -34,11 +28,11 @@
 */ answer/answer_id - one particular answer
  * SHOW page of 1 answer
 
-*/adverts - ads to the side
+*/adverts - ads to the side BONUS
  * advert INDEX page
 
 */tags - tags the user may select
  * INDEX of tags on one side
 
-*/ sidebar
+*/ sidebar BONUS
  *sidebar index
